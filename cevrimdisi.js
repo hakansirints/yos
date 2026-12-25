@@ -1,4 +1,4 @@
-const SURUM = 'yos-pages-faz-4-parti-23-es2';
+const SURUM = 'yos-pages-faz-4-parti-24-es2';
 const sayfalar = ['/yos/', '/yos/konular/', '/yos/soru-coz/', '/yos/yol-haritasi/', '/yos/cikmis-sorular/',
   '/yos/denemeler/', '/yos/ilerleme/', '/yos/defterim/', '/yos/yedekleme/'];
 const temel = ['/yos/manifest.webmanifest','/yos/isaret.svg','/yos/veri/ozet.json','/yos/veri/arsiv.json',
