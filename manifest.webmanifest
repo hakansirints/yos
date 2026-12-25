@@ -1,0 +1,10 @@
+{
+  "id": "/yos/",
+  "name": "Yurt dışı öğretmenlik · Çalışma Masası",
+  "short_name": "Çalışma Masası",
+  "start_url": "/yos/",
+  "scope": "/yos/",
+  "display": "standalone",
+  "lang": "tr",
+  "icons": [{"src":"/yos/isaret.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
+}

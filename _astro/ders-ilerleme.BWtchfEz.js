@@ -1,0 +1,1 @@
+const n=()=>({goruldu:!1,kendiniDeger:null,sonBolum:null});function r(s,e){return e==="sunus-ve-bulus"?s.ders:s.dersler?.[e]??n()}function l(s,e,u){Object.assign(e==="sunus-ve-bulus"?s.ders:s.dersler[e]??=n(),u)}export{l as a,r as d};
