@@ -1,6 +1,6 @@
-const SURUM = 'yos-pages-faz-5-v1';
+const SURUM = 'yos-pages-faz-6-v1';
 const sayfalar = ['/yos/', '/yos/konular/', '/yos/soru-coz/', '/yos/yol-haritasi/', '/yos/cikmis-sorular/',
-  '/yos/denemeler/', '/yos/tekrar/', '/yos/ilerleme/', '/yos/defterim/', '/yos/yedekleme/'];
+  '/yos/denemeler/', '/yos/tekrar/', '/yos/sozlu/', '/yos/ilerleme/', '/yos/defterim/', '/yos/yedekleme/'];
 const temel = ['/yos/manifest.webmanifest','/yos/isaret.svg','/yos/veri/ozet.json','/yos/veri/arsiv.json','/yos/veri/tekrar.json',
   ...['ozgun-1','ozgun-2','ozgun-3','2020','2021','2022','2023','2024','2025-1000','2025-1400'].map(id => '/yos/veri/' + id + '.json'),
   '/yos/soru-gorselleri/2023/56.png',
