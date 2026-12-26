@@ -1,8 +1,8 @@
-const SURUM = 'yos-pages-faz-4-parti-32-es2';
+const SURUM = 'yos-pages-faz-5-v1';
 const sayfalar = ['/yos/', '/yos/konular/', '/yos/soru-coz/', '/yos/yol-haritasi/', '/yos/cikmis-sorular/',
-  '/yos/denemeler/', '/yos/ilerleme/', '/yos/defterim/', '/yos/yedekleme/'];
-const temel = ['/yos/manifest.webmanifest','/yos/isaret.svg','/yos/veri/ozet.json','/yos/veri/arsiv.json',
-  ...['2020','2021','2022','2023','2024','2025-1000','2025-1400'].map(id => '/yos/veri/' + id + '.json'),
+  '/yos/denemeler/', '/yos/tekrar/', '/yos/ilerleme/', '/yos/defterim/', '/yos/yedekleme/'];
+const temel = ['/yos/manifest.webmanifest','/yos/isaret.svg','/yos/veri/ozet.json','/yos/veri/arsiv.json','/yos/veri/tekrar.json',
+  ...['ozgun-1','ozgun-2','ozgun-3','2020','2021','2022','2023','2024','2025-1000','2025-1400'].map(id => '/yos/veri/' + id + '.json'),
   '/yos/soru-gorselleri/2023/56.png',
   ...['sourceserif4','schibstedgrotesk'].flatMap(aile => ['latin','latin-ext'].map(kume => '/yos/fontlar/' + aile + '-' + kume + '.woff2')),
 ];
@@ -30,7 +30,7 @@ self.addEventListener('install', event => {
           dosyalar.add(new URL(eslesme[1], self.location.origin + yol).pathname);
         }
       }
-      if (yol.startsWith('/yos/veri/') && yol !== '/yos/veri/ozet.json') {
+      if (yol.startsWith('/yos/veri/') && yol !== '/yos/veri/ozet.json' && yol !== '/yos/veri/tekrar.json') {
         for (const soru of await yanit.json()) if (soru.görselGerekli) dosyalar.add('/yos/' + soru.görsel.replace('soru-gorselleri/', 'kitapcik/'));
       }
     }
