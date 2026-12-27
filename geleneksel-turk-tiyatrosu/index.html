@@ -19,7 +19,7 @@
       stat=element('span','')
       stat.className='courseStat'
       stat.append(element('span',''),element('span',''))
-      button.insertBefore(stat,button.querySelector('svg'))
+      button.insertBefore(stat,button.querySelector(':scope > svg'))
     }
     stat.classList.toggle('remaining',!isDone)
     stat.style.setProperty('--fill',value+'%')
