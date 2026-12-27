@@ -212,7 +212,7 @@
 })()
 </script> </div> <main> <article> <div class="intro"><b>Konu 01</b><h1>Öğretim İlkeleri</h1>Güncel Akademi Ders Notu</div> <div id="studyBar"> <div class="tools"> <button id="done">Tamamladım</button><button id="star">☆ Favori</button><button id="review">Tekrar</button><button id="notes">Not al</button><button id="offline" hidden>Çevrimdışı kaydet</button> </div> <div class="tools"><span id="where"></span><span class="sync"></span></div> </div> <div id="aiStudio" class="ai-studio" data-scene="0"> <div class="ai-topbar"> <div class="ai-brand"> <span class="ai-pill-logo" aria-hidden="true"> <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2l2.1 6.4L20.5 10.5l-6.4 2.1L12 19l-2.1-6.4L3.5 10.5l6.4-2.1L12 2zm7 13l1 3 3 1-3 1-1 3-1-3-3-1 3-1 1-3z"></path></svg>
 AI Sunum
-</span> <div class="ai-tabs" role="tablist" aria-label="Sunum slaytları"> <button class="ai-tab" role="tab" aria-selected="true" data-go="0"><b>1</b> Giriş</button> <button class="ai-tab" role="tab" aria-selected="false" data-go="1"><b>2</b> Öğrenci &amp; Yaşam</button> <button class="ai-tab" role="tab" aria-selected="false" data-go="2"><b>3</b> 4 Yön Köprüsü</button> <button class="ai-tab" role="tab" aria-selected="false" data-go="3"><b>4</b> Derste Nasıl?</button> <button class="ai-tab" role="tab" aria-selected="false" data-go="4"><b>5</b> Sınıf Simülatörü</button> <button class="ai-tab" role="tab" aria-selected="false" data-go="5"><b>6</b> Tuzak Düellosu</button> <button class="ai-tab" role="tab" aria-selected="false" data-go="6"><b>7</b> Özet Şifre</button> <button class="ai-tab" role="tab" aria-selected="false" data-go="7"><b>8</b> Mini Sınav</button> </div> </div> <button type="button" id="aiFsBtn" class="ai-fs-btn" title="Tam ekran sunumu aç veya kapat"> <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"></path></svg> <span>Tam Ekran</span> </button> </div> <div class="ai-prog"><i id="aiProgFill" style="width:12.5%"></i></div> <div class="ai-stage"> <!-- SLAYT 1: GİRİŞ / BÜYÜK RESİM --> <section id="baslik-0" class="ai-scene slide-center" data-index="0"> <div class="slide-kicker">Büyük Resim · 11 Temel Kural</div> <h2 class="slide-hero">Öğretim İlkeleri Nedir?</h2> <p class="slide-lead">Öğrenme sürecinin <strong>etkili ve verimli</strong> yürütülmesini sağlayan temel kurallardır. 11 ilkeyi tek tek ezberlemek yerine <strong>3 basit soru</strong> altında toplarsan hepsi kendiliğinden oturur:</p> <div class="slide-3col"> <button type="button" class="pillar p-teal" data-jump="1"> <span class="p-num">4 İlke</span> <strong>1. Kime ve Ne İçin?</strong> <small>Öğrenciye Görelik · Bütünlük · Hayatilik · Aktüalite</small> </button> <button type="button" class="pillar p-blue" data-jump="2"> <span class="p-num">4 İlke</span> <strong>2. Nereden Nereye?</strong> <small>Somuttan Soyuta · Yakından Uzağa · Bilinenden Bilinmeyene · Kolaydan Zora</small> </button> <button type="button" class="pillar p-amber" data-jump="3"> <span class="p-num">3 İlke</span> <strong>3. Derste Nasıl?</strong> <small>Etkin Katılım · Açıklık (Ayanilik) · Ekonomiklik</small> </button> </div> </section> <!-- SLAYT 2: ÖĞRENCİ & YAŞAM (4 İLKE, TEK ODAK) --> <section id="baslik-1" class="ai-scene" data-index="1" hidden> <div class="slide-head"> <h2>1. Kime ve Ne İçin? (Öğrenci &amp; Yaşam)</h2> <div class="pill-switch"> <button type="button" class="sw active" data-s2="gorelik">Öğrenciye Görelik</button> <button type="button" class="sw" data-s2="butunluk">Bütünlük</button> <button type="button" class="sw" data-s2="hayatilik">Hayatilik</button> <button type="button" class="sw" data-s2="aktuel">Aktüalite</button> </div> </div> <div class="focus-deck"> <div class="focus-visual" id="s2Visual"></div> <div class="focus-body"> <div class="focus-top"><h3 id="s2Title"></h3><span class="alias-tag" id="s2Alias"></span></div> <p class="focus-def" id="s2Def"></p> <p class="focus-why" id="s2Why"></p> <div class="focus-foot"> <div class="focus-ex" id="s2Ex"></div> <div class="focus-key" id="s2Key"></div> </div> </div> </div> </section> <!-- SLAYT 3: 4 YÖN KÖPRÜSÜ (TEK ODAKLI ANİMASYON) --> <section id="baslik-2" class="ai-scene" data-index="2" hidden> <div class="slide-head"> <h2>2. Nereden Nereye? (Zihinsel Akış Köprüleri)</h2> <div class="pill-switch"> <button type="button" class="sw active" data-s3="somut">Somuttan Soyuta</button> <button type="button" class="sw" data-s3="yakin">Yakından Uzağa</button> <button type="button" class="sw" data-s3="bilinen">Bilinenden Bilinmeyene</button> <button type="button" class="sw" data-s3="kolay">Kolaydan Zora</button> </div> </div> <div class="bridge-stage"> <div class="bridge-box" id="s3Bridge"> <div class="b-side b-from"><span id="s3FromTag"></span><strong id="s3FromMain"></strong><small id="s3FromSub"></small></div> <div class="b-arrow"> <svg viewBox="0 0 120 36" width="110" height="34" aria-hidden="true"> <path d="M6 18 L96 18" stroke="#006856" stroke-width="3.5" class="ai-dash"></path> <polygon points="96,10 114,18 96,26" fill="#006856"></polygon> </svg> <span id="s3Label"></span> </div> <div class="b-side b-to"><span id="s3ToTag"></span><strong id="s3ToMain"></strong><small id="s3ToSub"></small></div> </div> <div class="bridge-copy"> <p class="focus-def" id="s3Def"></p> <p class="focus-why" id="s3Why"></p> <div class="focus-foot"> <div class="focus-ex" id="s3Ex"></div> <div class="focus-key" id="s3Key"></div> </div> </div> </div> </section> <!-- SLAYT 4: DERSTE NASIL? (3 İLKE, TEK ODAK) --> <section id="baslik-3" class="ai-scene" data-index="3" hidden> <div class="slide-head"> <h2>3. Derste Nasıl? (Uygulama &amp; Verimlilik)</h2> <div class="pill-switch"> <button type="button" class="sw active" data-s4="etkin">Etkin Katılım</button> <button type="button" class="sw" data-s4="aciklik">Açıklık (Ayanilik)</button> <button type="button" class="sw" data-s4="ekonomik">Ekonomiklik</button> </div> </div> <div class="focus-deck"> <div class="focus-visual" id="s4Visual"></div> <div class="focus-body"> <div class="focus-top"><h3 id="s4Title"></h3><span class="alias-tag" id="s4Alias"></span></div> <p class="focus-def" id="s4Def"></p> <p class="focus-why" id="s4Why"></p> <div class="focus-foot"> <div class="focus-ex" id="s4Ex"></div> <div class="focus-key" id="s4Key"></div> </div> </div> </div> </section> <!-- SLAYT 5: CANLI SINIF SİMÜLATÖRÜ --> <section id="baslik-4" class="ai-scene" data-index="4" hidden> <div class="slide-head"> <h2>Canlı Sınıf Simülatörü · İlkeleri Aç, Farkı Gör</h2> <button type="button" id="simAll" class="sw active">Hepsini Aç (%100)</button> </div> <div class="sim-layout"> <div class="sim-canvas"> <div class="oi-meter"><span>Öğrenme Verimi</span><div class="oi-bar"><i id="effFill" style="width:40%"></i></div><strong id="effPct">%40</strong></div> <svg class="ai-svg" viewBox="0 0 420 182" role="img" aria-label="Sınıf simülatörü"> <rect x="6" y="6" width="408" height="170" rx="12" fill="#f3f9f7" stroke="#d4e5df"></rect> <g id="simAcik" class="sim-layer"><rect x="106" y="16" width="208" height="42" rx="8" fill="#d9efe8" stroke="#006856" stroke-width="2"></rect><text x="210" y="34" text-anchor="middle" font-size="11" font-weight="700" fill="#105951">👁 👂 ✋ Açıklık (Ayanilik)</text><text x="210" y="49" text-anchor="middle" font-size="9.5" fill="#536b70">Gerçek nesne, model ve çoklu duyu</text></g> <g id="simGorel" class="sim-layer on"><rect x="18" y="72" width="122" height="44" rx="9" fill="#eef3ff" stroke="#244eaa" stroke-width="1.8"></rect><text x="79" y="92" text-anchor="middle" font-size="10.5" font-weight="700" fill="#244eaa">Öğrenciye Görelik</text><text x="79" y="106" text-anchor="middle" font-size="9" fill="#3a4d7a">Hıza göre farklı etkinlik</text></g> <g id="simEtkin" class="sim-layer"><rect x="149" y="72" width="122" height="44" rx="9" fill="#fff7e6" stroke="#d48c25" stroke-width="1.8"></rect><text x="210" y="92" text-anchor="middle" font-size="10.5" font-weight="700" fill="#905210">Etkin Katılım</text><text x="210" y="106" text-anchor="middle" font-size="9" fill="#6b4a1e">Deney · Yaparak öğrenme</text></g> <g id="simEkon" class="sim-layer"><rect x="280" y="72" width="122" height="44" rx="9" fill="#fdebed" stroke="#b3293f" stroke-width="1.8"></rect><text x="341" y="92" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b3293f">Ekonomiklik</text><text x="341" y="106" text-anchor="middle" font-size="9" fill="#7a2330">1 etkinlik = Çok kazanım</text></g> <g id="simButun" class="sim-layer"><rect x="64" y="128" width="292" height="36" rx="9" fill="#f5ebfa" stroke="#79338e" stroke-width="1.8"></rect><text x="210" y="150" text-anchor="middle" font-size="10.5" font-weight="700" fill="#79338e">BÜTÜNLÜK: Bilişsel + Duyuşsal + Sosyal + Fiziksel</text></g> </svg> </div> <div class="oi-toggles"> <label><input type="checkbox" data-sim="simGorel" checked> <span><strong>Öğrenciye Görelik:</strong> Bireysel farklılıklara uygun hız.</span></label> <label><input type="checkbox" data-sim="simEtkin"> <span><strong>Etkin Katılım:</strong> Öğrenci pasif değil, deneyle aktif.</span></label> <label><input type="checkbox" data-sim="simAcik"> <span><strong>Açıklık:</strong> Çoklu duyu, gerçek nesne ve anlaşılır dil.</span></label> <label><input type="checkbox" data-sim="simEkon"> <span><strong>Ekonomiklik:</strong> Zaman, emek, maliyet tasarrufu.</span></label> <label><input type="checkbox" data-sim="simButun"> <span><strong>Bütünlük:</strong> Bilgi, tutum ve beceri birlikte.</span></label> </div> </div> </section> <!-- SLAYT 6: TUZAK DÜELLOSU (TEK ÇİFT ODAKLI) --> <section id="baslik-5" class="ai-scene" data-index="5" hidden> <div class="slide-head"> <h2>Sınavda Karıştırılan Çiftler Düellosu</h2> <div class="pill-switch"> <button type="button" class="sw active" data-duel="0">Hayatilik ↔ Güncellik</button> <button type="button" class="sw" data-duel="1">Somut ↔ Açıklık</button> <button type="button" class="sw" data-duel="2">Bilinen ↔ Kolay</button> <button type="button" class="sw" data-duel="3">Görelik ↔ Bütünlük</button> </div> </div> <div class="oi-duel"> <div class="oi-side s-a"> <strong id="dATitle"></strong> <p id="dADesc"></p> <div class="focus-ex" id="dAEx"></div> </div> <div class="oi-vs">VS</div> <div class="oi-side s-b"> <strong id="dBTitle"></strong> <p id="dBDesc"></p> <div class="focus-ex" id="dBEx"></div> </div> </div> <div class="ai-tip" id="dTip" style="margin-top:12px"></div> </section> <!-- SLAYT 7: TEK BAKIŞTA ÖZET ŞİFRE --> <section id="baslik-6" class="ai-scene" data-index="6" hidden> <div class="slide-head"> <h2>Sınavdan 1 Dakika Önce · 11 Anahtar Kelime</h2> <span class="alias-tag">Gördüğün anda işaretle</span> </div> <div class="cheat-grid"> <div><span>Bireysel farklılıklar</span><b>Öğrenciye Görelik</b></div> <div><span>Günlük yaşamda kullanma</span><b>Hayatilik</b></div> <div><span>Güncel haber ve olaylar</span><b>Aktüalite (Güncellik)</b></div> <div><span>Nesneden kavrama</span><b>Somuttan Soyuta</b></div> <div><span>Yaparak yaşayarak öğrenme</span><b>Etkin Katılım</b></div> <div><span>Gerçek nesne, çoklu duyu</span><b>Açıklık (Ayanilik)</b></div> <div><span>Tek etkinlik, çok kazanım</span><b>Ekonomiklik</b></div> <div><span>Yakın çevreden başlama</span><b>Yakından Uzağa</b></div> <div><span>Ön bilgileri kullanma</span><b>Bilinenden Bilinmeyene</b></div> <div><span>Güçlük derecesi</span><b>Kolaydan Zora</b></div> <div><span>Çok yönlü gelişim</span><b>Bütünlük</b></div> </div> </section> <!-- SLAYT 8: MİNİ SINAV --> <section id="baslik-7" class="ai-scene slide-quiz" data-index="7" hidden> <div class="slide-head"> <h2>Mini Sınav · 10 Senaryo Sorusu</h2> <div class="quiz-badges"><span id="qCounter">Soru 1 / 10</span><strong id="qScore">Doğru: 0</strong></div> </div> <div class="quiz-card"> <h3 id="qText"></h3> <div id="qOpts" class="ai-qopts"></div> <div id="qFeedback" class="ai-qfb" hidden></div> <div class="ai-quiz-foot"> <button type="button" id="qNext" hidden>Sonraki Soru →</button> <button type="button" id="qRestart" hidden>↻ Tekrar Çöz</button> </div> </div> </section> </div> <div class="ai-bottombar"> <button type="button" id="aiPrev">← Önceki</button> <div class="ai-dots" id="aiDots" aria-hidden="true"></div> <span class="ai-hint">Klavye: ← / → · ESC</span> <button type="button" id="aiNext">Sonraki →</button> </div> </div> <style>
+</span> <div class="ai-tabs" role="tablist" aria-label="Sunum slaytları"> <button class="ai-tab" role="tab" aria-selected="true" data-go="0"><b>1</b> Giriş</button> <button class="ai-tab" role="tab" aria-selected="false" data-go="1"><b>2</b> Öğrenci &amp; Yaşam</button> <button class="ai-tab" role="tab" aria-selected="false" data-go="2"><b>3</b> 4 Yön Köprüsü</button> <button class="ai-tab" role="tab" aria-selected="false" data-go="3"><b>4</b> Derste Nasıl?</button> <button class="ai-tab" role="tab" aria-selected="false" data-go="4"><b>5</b> Sınıf Simülatörü</button> <button class="ai-tab" role="tab" aria-selected="false" data-go="5"><b>6</b> Tuzak Düellosu</button> <button class="ai-tab" role="tab" aria-selected="false" data-go="6"><b>7</b> Özet Şifre</button> <button class="ai-tab" role="tab" aria-selected="false" data-go="7"><b>8</b> Mini Sınav</button> </div> </div> <button type="button" id="aiFsBtn" class="ai-fs-btn" title="Tam ekran sunumu aç veya kapat"> <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"></path></svg> <span>Tam Ekran</span> </button> </div> <div class="ai-prog"><i id="aiProgFill" style="width:12.5%"></i></div> <div class="ai-stage"> <!-- SLAYT 1: GİRİŞ / BÜYÜK RESİM --> <section id="baslik-0" class="ai-scene slide-center" data-index="0"> <div class="slide-kicker">Büyük Resim · 11 Temel Kural</div> <h2 class="slide-hero">Öğretim İlkeleri Nedir?</h2> <p class="slide-lead">Öğrenme sürecinin <strong>etkili ve verimli</strong> yürütülmesini sağlayan temel kurallardır. 11 ilkeyi tek tek ezberlemek yerine <strong>3 basit soru</strong> altında toplarsan hepsi kendiliğinden oturur:</p> <div class="slide-3col"> <button type="button" class="pillar p-teal" data-jump="1"> <span class="p-num">4 İlke</span> <strong>1. Kime ve Ne İçin?</strong> <small>Öğrenciye Görelik · Bütünlük · Hayatilik · Aktüalite</small> </button> <button type="button" class="pillar p-blue" data-jump="2"> <span class="p-num">4 İlke</span> <strong>2. Nereden Nereye?</strong> <small>Somuttan Soyuta · Yakından Uzağa · Bilinenden Bilinmeyene · Kolaydan Zora</small> </button> <button type="button" class="pillar p-amber" data-jump="3"> <span class="p-num">3 İlke</span> <strong>3. Derste Nasıl?</strong> <small>Etkin Katılım · Açıklık (Ayanilik) · Ekonomiklik</small> </button> </div> </section> <!-- SLAYT 2: ÖĞRENCİ & YAŞAM (4 İLKE, TEK ODAK) --> <section id="baslik-1" class="ai-scene" data-index="1" hidden> <div class="slide-head"> <h2>1. Kime ve Ne İçin? (Öğrenci &amp; Yaşam)</h2> <div class="pill-switch"> <button type="button" class="sw active" data-s2="gorelik">Öğrenciye Görelik</button> <button type="button" class="sw" data-s2="butunluk">Bütünlük</button> <button type="button" class="sw" data-s2="hayatilik">Hayatilik</button> <button type="button" class="sw" data-s2="aktuel">Aktüalite</button> </div> </div> <div class="focus-deck"> <div class="focus-visual" id="s2Visual"></div> <div class="focus-body"> <div class="focus-top"><h3 id="s2Title"></h3><span class="alias-tag" id="s2Alias"></span></div> <p class="focus-def" id="s2Def"></p> <p class="focus-why" id="s2Why"></p> <div class="focus-foot"> <div class="focus-ex" id="s2Ex"></div> <div class="focus-key" id="s2Key"></div> </div> </div> </div> </section> <!-- SLAYT 3: 4 YÖN KÖPRÜSÜ (TEK ODAKLI ANİMASYON) --> <section id="baslik-2" class="ai-scene" data-index="2" hidden> <div class="slide-head"> <h2>2. Nereden Nereye? (Zihinsel Akış Köprüleri)</h2> <div class="pill-switch"> <button type="button" class="sw active" data-s3="somut">Somuttan Soyuta</button> <button type="button" class="sw" data-s3="yakin">Yakından Uzağa</button> <button type="button" class="sw" data-s3="bilinen">Bilinenden Bilinmeyene</button> <button type="button" class="sw" data-s3="kolay">Kolaydan Zora</button> </div> </div> <div class="bridge-stage"> <div class="bridge-box" id="s3Bridge"> <div class="b-side b-from"><span id="s3FromTag"></span><strong id="s3FromMain"></strong><small id="s3FromSub"></small></div> <div class="b-arrow"> <svg viewBox="0 0 120 36" width="110" height="34" aria-hidden="true"> <path d="M6 18 L96 18" stroke="#006856" stroke-width="3.5" class="ai-dash"></path> <polygon points="96,10 114,18 96,26" fill="#006856"></polygon> </svg> <span id="s3Label"></span> </div> <div class="b-side b-to"><span id="s3ToTag"></span><strong id="s3ToMain"></strong><small id="s3ToSub"></small></div> </div> <div class="bridge-copy"> <p class="focus-def" id="s3Def"></p> <p class="focus-why" id="s3Why"></p> <div class="focus-foot"> <div class="focus-ex" id="s3Ex"></div> <div class="focus-key" id="s3Key"></div> </div> </div> </div> </section> <!-- SLAYT 4: DERSTE NASIL? (3 İLKE, TEK ODAK) --> <section id="baslik-3" class="ai-scene" data-index="3" hidden> <div class="slide-head"> <h2>3. Derste Nasıl? (Uygulama &amp; Verimlilik)</h2> <div class="pill-switch"> <button type="button" class="sw active" data-s4="etkin">Etkin Katılım</button> <button type="button" class="sw" data-s4="aciklik">Açıklık (Ayanilik)</button> <button type="button" class="sw" data-s4="ekonomik">Ekonomiklik</button> </div> </div> <div class="focus-deck"> <div class="focus-visual" id="s4Visual"></div> <div class="focus-body"> <div class="focus-top"><h3 id="s4Title"></h3><span class="alias-tag" id="s4Alias"></span></div> <p class="focus-def" id="s4Def"></p> <p class="focus-why" id="s4Why"></p> <div class="focus-foot"> <div class="focus-ex" id="s4Ex"></div> <div class="focus-key" id="s4Key"></div> </div> </div> </div> </section> <!-- SLAYT 5: CANLI SINIF SİMÜLATÖRÜ --> <section id="baslik-4" class="ai-scene" data-index="4" hidden> <div class="slide-head"> <h2>Canlı Sınıf Simülatörü · İlkeleri Aç, Farkı Gör</h2> <button type="button" id="simAll" class="sw active">Hepsini Aç (%100)</button> </div> <div class="sim-layout"> <div class="sim-canvas"> <div class="oi-meter"><span>Öğrenme Verimi</span><div class="oi-bar"><i id="effFill" style="width:40%"></i></div><strong id="effPct">%40</strong></div> <svg class="ai-svg" viewBox="0 0 420 182" role="img" aria-label="Sınıf simülatörü"> <rect x="6" y="6" width="408" height="170" rx="12" fill="#f3f9f7" stroke="#d4e5df"></rect> <g id="simAcik" class="sim-layer"><rect x="106" y="16" width="208" height="42" rx="8" fill="#d9efe8" stroke="#006856" stroke-width="2"></rect><text x="210" y="34" text-anchor="middle" font-size="11" font-weight="700" fill="#105951">👁 👂 ✋ Açıklık (Ayanilik)</text><text x="210" y="49" text-anchor="middle" font-size="9.5" fill="#536b70">Gerçek nesne, model ve çoklu duyu</text></g> <g id="simGorel" class="sim-layer on"><rect x="18" y="72" width="122" height="44" rx="9" fill="#eef3ff" stroke="#244eaa" stroke-width="1.8"></rect><text x="79" y="92" text-anchor="middle" font-size="10.5" font-weight="700" fill="#244eaa">Öğrenciye Görelik</text><text x="79" y="106" text-anchor="middle" font-size="9" fill="#3a4d7a">Hıza göre farklı etkinlik</text></g> <g id="simEtkin" class="sim-layer"><rect x="149" y="72" width="122" height="44" rx="9" fill="#fff7e6" stroke="#d48c25" stroke-width="1.8"></rect><text x="210" y="92" text-anchor="middle" font-size="10.5" font-weight="700" fill="#905210">Etkin Katılım</text><text x="210" y="106" text-anchor="middle" font-size="9" fill="#6b4a1e">Deney · Yaparak öğrenme</text></g> <g id="simEkon" class="sim-layer"><rect x="280" y="72" width="122" height="44" rx="9" fill="#fdebed" stroke="#b3293f" stroke-width="1.8"></rect><text x="341" y="92" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b3293f">Ekonomiklik</text><text x="341" y="106" text-anchor="middle" font-size="9" fill="#7a2330">1 etkinlik = Çok kazanım</text></g> <g id="simButun" class="sim-layer"><rect x="64" y="128" width="292" height="36" rx="9" fill="#f5ebfa" stroke="#79338e" stroke-width="1.8"></rect><text x="210" y="150" text-anchor="middle" font-size="10.5" font-weight="700" fill="#79338e">BÜTÜNLÜK: Bilişsel + Duyuşsal + Sosyal + Fiziksel</text></g> </svg> </div> <div class="oi-toggles"> <label><input type="checkbox" data-sim="simGorel" checked> <span><strong>Öğrenciye Görelik:</strong> Bireysel farklılıklara uygun hız.</span></label> <label><input type="checkbox" data-sim="simEtkin"> <span><strong>Etkin Katılım:</strong> Öğrenci pasif değil, deneyle aktif.</span></label> <label><input type="checkbox" data-sim="simAcik"> <span><strong>Açıklık:</strong> Çoklu duyu, gerçek nesne ve anlaşılır dil.</span></label> <label><input type="checkbox" data-sim="simEkon"> <span><strong>Ekonomiklik:</strong> Zaman, emek, maliyet tasarrufu.</span></label> <label><input type="checkbox" data-sim="simButun"> <span><strong>Bütünlük:</strong> Bilgi, tutum ve beceri birlikte.</span></label> </div> </div> </section> <!-- SLAYT 6: TUZAK DÜELLOSU (TEK ÇİFT ODAKLI) --> <section id="baslik-5" class="ai-scene" data-index="5" hidden> <div class="slide-head"> <h2>Sınavda Karıştırılan Çiftler Düellosu</h2> <div class="pill-switch"> <button type="button" class="sw active" data-duel="0">Hayatilik ↔ Güncellik</button> <button type="button" class="sw" data-duel="1">Somut ↔ Açıklık</button> <button type="button" class="sw" data-duel="2">Bilinen ↔ Kolay</button> <button type="button" class="sw" data-duel="3">Görelik ↔ Bütünlük</button> </div> </div> <div class="oi-duel"> <div class="oi-side s-a"> <strong id="dATitle"></strong> <p id="dADesc"></p> <div class="focus-ex" id="dAEx"></div> </div> <div class="oi-vs">VS</div> <div class="oi-side s-b"> <strong id="dBTitle"></strong> <p id="dBDesc"></p> <div class="focus-ex" id="dBEx"></div> </div> </div> <div class="ai-tip" id="dTip" style="margin-top:12px"></div> </section> <!-- SLAYT 7: TEK BAKIŞTA ÖZET ŞİFRE --> <section id="baslik-6" class="ai-scene" data-index="6" hidden> <div class="slide-head"> <h2>Sınavdan 1 Dakika Önce · 11 Anahtar Kelime</h2> <span class="alias-tag">Gördüğün anda işaretle</span> </div> <div class="cheat-grid"> <div><span>Bireysel farklılıklar</span><b>Öğrenciye Görelik</b></div> <div><span>Günlük yaşamda kullanma</span><b>Hayatilik</b></div> <div><span>Güncel haber ve olaylar</span><b>Aktüalite (Güncellik)</b></div> <div><span>Nesneden kavrama</span><b>Somuttan Soyuta</b></div> <div><span>Yaparak yaşayarak öğrenme</span><b>Etkin Katılım</b></div> <div><span>Gerçek nesne, çoklu duyu</span><b>Açıklık (Ayanilik)</b></div> <div><span>Tek etkinlik, çok kazanım</span><b>Ekonomiklik</b></div> <div><span>Yakın çevreden başlama</span><b>Yakından Uzağa</b></div> <div><span>Ön bilgileri kullanma</span><b>Bilinenden Bilinmeyene</b></div> <div><span>Güçlük derecesi</span><b>Kolaydan Zora</b></div> <div><span>Çok yönlü gelişim</span><b>Bütünlük</b></div> </div> </section> <!-- SLAYT 8: MİNİ SINAV --> <section id="baslik-7" class="ai-scene slide-quiz" data-index="7" hidden> <div class="slide-head"> <h2>Mini Sınav · 10 Senaryo Sorusu</h2> <div class="quiz-badges"><span id="qCounter">Soru 1 / 10</span><strong id="qScore">Doğru: 0</strong></div> </div> <div class="quiz-card"> <h3 id="qText"></h3> <div id="qOpts" class="ai-qopts"></div> <div id="qFeedback" class="ai-qfb" hidden></div> <div class="ai-quiz-foot"> <button type="button" id="qNext" hidden>Sonraki Soru →</button> <button type="button" id="qRestart" hidden>↻ Tekrar Çöz</button> </div> </div> </section> </div> <div class="ai-bottombar"> <button type="button" id="aiPrev">← Önceki</button> <div class="ai-dots" id="aiDots" aria-hidden="true"></div> <span class="ai-hint" id="aiStepLabel">1 / 19 · ← / →</span> <button type="button" id="aiNext">Sonraki →</button> </div> </div> <style>
 .ai-lesson-page header, .ai-lesson-page main { width: min(1100px, 96%); }
 .ai-lesson-page main { padding-bottom: 24px; }
 .ai-lesson-page article { padding: 14px 18px; }
@@ -363,7 +363,12 @@ AI Sunum
   const nextBtn = document.getElementById('aiNext')
   const fsBtn = document.getElementById('aiFsBtn')
   const progFill = document.getElementById('aiProgFill')
+  const stepLabel = document.getElementById('aiStepLabel')
   let idx = 0
+  const s2Keys = ['gorelik', 'butunluk', 'hayatilik', 'aktuel']
+  const s3Keys = ['somut', 'yakin', 'bilinen', 'kolay']
+  const s4Keys = ['etkin', 'aciklik', 'ekonomik']
+  let s2Idx = 0, s3Idx = 0, s4Idx = 0, dIdx = 0
 
   scenes.forEach((_, i) => {
     const dot = document.createElement('i')
@@ -372,25 +377,55 @@ AI Sunum
   })
   const dots = [...dotsWrap.children]
 
-  function go(n) {
+  function stepInfo() {
+    // 1 + 4 + 4 + 3 + 1 + 4 + 1 + 1 = 19 total steps
+    const offsets = [0, 1, 5, 9, 12, 13, 17, 18]
+    const sub = idx === 1 ? s2Idx : idx === 2 ? s3Idx : idx === 3 ? s4Idx : idx === 5 ? dIdx : 0
+    return { cur: offsets[idx] + sub + 1, total: 19 }
+  }
+  function syncBar() {
+    const { cur, total } = stepInfo()
+    progFill.style.width = (cur / total * 100) + '%'
+    if (stepLabel) stepLabel.textContent = cur + ' / ' + total + ' · Klavye ← / →'
+    prevBtn.disabled = cur === 1
+    nextBtn.textContent = cur === total ? 'Başa Dön ↺' : 'Sonraki →'
+  }
+
+  function go(n, tail = false) {
     idx = (n + scenes.length) % scenes.length
     studio.dataset.scene = idx
     scenes.forEach((s, i) => { s.hidden = i !== idx })
     tabs.forEach((t, i) => t.setAttribute('aria-selected', String(i === idx)))
     dots.forEach((d, i) => d.classList.toggle('on', i === idx))
-    progFill.style.width = ((idx + 1) / scenes.length * 100) + '%'
-    prevBtn.disabled = idx === 0
-    nextBtn.textContent = idx === scenes.length - 1 ? 'Başa Dön ↺' : 'Sonraki →'
+    if (idx === 1) setS2(s2Keys[tail ? s2Keys.length - 1 : 0])
+    if (idx === 2) setS3(s3Keys[tail ? s3Keys.length - 1 : 0])
+    if (idx === 3) setS4(s4Keys[tail ? s4Keys.length - 1 : 0])
+    if (idx === 5) setDuel(tail ? 3 : 0)
+    syncBar()
+  }
+  function stepNext() {
+    if (idx === 1 && s2Idx < s2Keys.length - 1) return setS2(s2Keys[s2Idx + 1])
+    if (idx === 2 && s3Idx < s3Keys.length - 1) return setS3(s3Keys[s3Idx + 1])
+    if (idx === 3 && s4Idx < s4Keys.length - 1) return setS4(s4Keys[s4Idx + 1])
+    if (idx === 5 && dIdx < 3) return setDuel(dIdx + 1)
+    go(idx + 1, false)
+  }
+  function stepPrev() {
+    if (idx === 1 && s2Idx > 0) return setS2(s2Keys[s2Idx - 1])
+    if (idx === 2 && s3Idx > 0) return setS3(s3Keys[s3Idx - 1])
+    if (idx === 3 && s4Idx > 0) return setS4(s4Keys[s4Idx - 1])
+    if (idx === 5 && dIdx > 0) return setDuel(dIdx - 1)
+    if (idx > 0) go(idx - 1, true)
   }
   tabs.forEach(t => t.addEventListener('click', () => go(Number(t.dataset.go))))
   studio.querySelectorAll('[data-jump]').forEach(b => b.addEventListener('click', () => go(Number(b.dataset.jump))))
-  prevBtn.addEventListener('click', () => { if (idx > 0) go(idx - 1) })
-  nextBtn.addEventListener('click', () => go(idx + 1))
+  prevBtn.addEventListener('click', stepPrev)
+  nextBtn.addEventListener('click', stepNext)
 
   document.addEventListener('keydown', e => {
     if (e.target.matches('input,textarea')) return
-    if (e.key === 'ArrowRight') go(Math.min(scenes.length - 1, idx + 1))
-    if (e.key === 'ArrowLeft') go(Math.max(0, idx - 1))
+    if (e.key === 'ArrowRight') stepNext()
+    if (e.key === 'ArrowLeft') stepPrev()
     if (e.key === 'Escape' && studio.classList.contains('ai-fs-fallback')) {
       studio.classList.remove('ai-fs-fallback'); updateFsLabel()
     }
@@ -445,16 +480,19 @@ AI Sunum
     ]
   }
   const s2Btns = [...studio.querySelectorAll('[data-s2]')]
+  const s2El = { t: document.getElementById('s2Title'), a: document.getElementById('s2Alias'), d: document.getElementById('s2Def'), w: document.getElementById('s2Why'), e: document.getElementById('s2Ex'), k: document.getElementById('s2Key'), v: document.getElementById('s2Visual') }
   function setS2(k) {
+    s2Idx = s2Keys.indexOf(k)
     s2Btns.forEach(b => b.classList.toggle('active', b.dataset.s2 === k))
     const [t, a, d, w, e, key, svg] = s2Data[k]
-    document.getElementById('s2Title').textContent = t
-    document.getElementById('s2Alias').textContent = a
-    document.getElementById('s2Def').textContent = d
-    document.getElementById('s2Why').textContent = w
-    document.getElementById('s2Ex').innerHTML = '<strong>Örnek:</strong> ' + e
-    document.getElementById('s2Key').textContent = key
-    document.getElementById('s2Visual').innerHTML = svg
+    s2El.t.textContent = t
+    s2El.a.textContent = a
+    s2El.d.textContent = d
+    s2El.w.textContent = w
+    s2El.e.innerHTML = '<strong>Örnek:</strong> ' + e
+    s2El.k.textContent = key
+    s2El.v.innerHTML = svg
+    syncBar()
   }
   s2Btns.forEach(b => b.addEventListener('click', () => setS2(b.dataset.s2)))
   setS2('gorelik')
@@ -479,20 +517,23 @@ AI Sunum
       'Önce tek basamaklı, ardından çok basamaklı işlemlerin öğretilmesi.', 'Anahtar: Güçlük derecesi']
   }
   const s3Btns = [...studio.querySelectorAll('[data-s3]')]
+  const s3El = { ft: document.getElementById('s3FromTag'), fm: document.getElementById('s3FromMain'), fs: document.getElementById('s3FromSub'), lbl: document.getElementById('s3Label'), tt: document.getElementById('s3ToTag'), tm: document.getElementById('s3ToMain'), ts: document.getElementById('s3ToSub'), d: document.getElementById('s3Def'), w: document.getElementById('s3Why'), e: document.getElementById('s3Ex'), k: document.getElementById('s3Key') }
   function setS3(k) {
+    s3Idx = s3Keys.indexOf(k)
     s3Btns.forEach(b => b.classList.toggle('active', b.dataset.s3 === k))
     const [ft, fm, fs, lbl, tt, tm, ts, d, w, e, key] = s3Data[k]
-    document.getElementById('s3FromTag').textContent = ft
-    document.getElementById('s3FromMain').textContent = fm
-    document.getElementById('s3FromSub').textContent = fs
-    document.getElementById('s3Label').textContent = lbl
-    document.getElementById('s3ToTag').textContent = tt
-    document.getElementById('s3ToMain').textContent = tm
-    document.getElementById('s3ToSub').textContent = ts
-    document.getElementById('s3Def').textContent = d
-    document.getElementById('s3Why').textContent = w
-    document.getElementById('s3Ex').innerHTML = '<strong>Örnek:</strong> ' + e
-    document.getElementById('s3Key').textContent = key
+    s3El.ft.textContent = ft
+    s3El.fm.textContent = fm
+    s3El.fs.textContent = fs
+    s3El.lbl.textContent = lbl
+    s3El.tt.textContent = tt
+    s3El.tm.textContent = tm
+    s3El.ts.textContent = ts
+    s3El.d.textContent = d
+    s3El.w.textContent = w
+    s3El.e.innerHTML = '<strong>Örnek:</strong> ' + e
+    s3El.k.textContent = key
+    syncBar()
   }
   s3Btns.forEach(b => b.addEventListener('click', () => setS3(b.dataset.s3)))
   setS3('somut')
@@ -525,16 +566,19 @@ AI Sunum
     ]
   }
   const s4Btns = [...studio.querySelectorAll('[data-s4]')]
+  const s4El = { t: document.getElementById('s4Title'), a: document.getElementById('s4Alias'), d: document.getElementById('s4Def'), w: document.getElementById('s4Why'), e: document.getElementById('s4Ex'), k: document.getElementById('s4Key'), v: document.getElementById('s4Visual') }
   function setS4(k) {
+    s4Idx = s4Keys.indexOf(k)
     s4Btns.forEach(b => b.classList.toggle('active', b.dataset.s4 === k))
     const [t, a, d, w, e, key, svg] = s4Data[k]
-    document.getElementById('s4Title').textContent = t
-    document.getElementById('s4Alias').textContent = a
-    document.getElementById('s4Def').textContent = d
-    document.getElementById('s4Why').textContent = w
-    document.getElementById('s4Ex').innerHTML = '<strong>Örnek:</strong> ' + e
-    document.getElementById('s4Key').textContent = key
-    document.getElementById('s4Visual').innerHTML = svg
+    s4El.t.textContent = t
+    s4El.a.textContent = a
+    s4El.d.textContent = d
+    s4El.w.textContent = w
+    s4El.e.innerHTML = '<strong>Örnek:</strong> ' + e
+    s4El.k.textContent = key
+    s4El.v.innerHTML = svg
+    syncBar()
   }
   s4Btns.forEach(b => b.addEventListener('click', () => setS4(b.dataset.s4)))
   setS4('etkin')
@@ -565,16 +609,19 @@ AI Sunum
     ['Öğrenciye Görelik', 'Öğrencinin <strong>yaşı, gelişim düzeyi, hazırbulunuşluğu, ilgi ve hızına</strong> göre uyarlama.', 'Örnek: Öğrencilerin öğrenme hızlarına göre farklı etkinlikler hazırlanması.', 'Bütünlük', 'Öğrencinin <strong>bilişsel, duyuşsal, sosyal ve fiziksel</strong> gelişiminin birlikte ele alınması.', 'Örnek: Bir etkinlikte bilgi, tutum ve becerilerin birlikte geliştirilmesi.', 'Ayrım: Öğrenciler arası bireysel fark = Öğrenciye Görelik; tek öğrencinin tüm yönleriyle gelişimi = Bütünlük.']
   ]
   const dBtns = [...studio.querySelectorAll('[data-duel]')]
+  const dEl = { at: document.getElementById('dATitle'), ad: document.getElementById('dADesc'), ae: document.getElementById('dAEx'), bt: document.getElementById('dBTitle'), bd: document.getElementById('dBDesc'), be: document.getElementById('dBEx'), tip: document.getElementById('dTip') }
   function setDuel(i) {
+    dIdx = i
     dBtns.forEach(b => b.classList.toggle('active', Number(b.dataset.duel) === i))
     const [at, ad, ae, bt, bd, be, tip] = duels[i]
-    document.getElementById('dATitle').textContent = at
-    document.getElementById('dADesc').innerHTML = ad
-    document.getElementById('dAEx').textContent = ae
-    document.getElementById('dBTitle').textContent = bt
-    document.getElementById('dBDesc').innerHTML = bd
-    document.getElementById('dBEx').textContent = be
-    document.getElementById('dTip').innerHTML = '<strong>' + tip.split(':')[0] + ':</strong>' + tip.slice(tip.indexOf(':') + 1)
+    dEl.at.textContent = at
+    dEl.ad.innerHTML = ad
+    dEl.ae.textContent = ae
+    dEl.bt.textContent = bt
+    dEl.bd.innerHTML = bd
+    dEl.be.textContent = be
+    dEl.tip.innerHTML = '<strong>' + tip.split(':')[0] + ':</strong>' + tip.slice(tip.indexOf(':') + 1)
+    syncBar()
   }
   dBtns.forEach(b => b.addEventListener('click', () => setDuel(Number(b.dataset.duel))))
   setDuel(0)
