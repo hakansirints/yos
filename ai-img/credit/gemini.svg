@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <clipPath id="gem-star">
+      <path d="M12 1.2C12 7.16 16.84 12 22.8 12C16.84 12 12 16.84 12 22.8C12 16.84 7.16 12 1.2 12C7.16 12 12 7.16 12 1.2Z"/>
+    </clipPath>
+    <radialGradient id="gem-blue" cx="72%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#4285F4"/>
+      <stop offset="65%" stop-color="#3186FF"/>
+      <stop offset="100%" stop-color="#1A73E8"/>
+    </radialGradient>
+    <radialGradient id="gem-red" cx="26%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#EA4335"/>
+      <stop offset="62%" stop-color="#EA4335" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#EA4335" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gem-yellow" cx="26%" cy="74%" r="54%">
+      <stop offset="0%" stop-color="#FBBC05"/>
+      <stop offset="60%" stop-color="#FBBC05" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#FBBC05" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gem-green" cx="62%" cy="84%" r="52%">
+      <stop offset="0%" stop-color="#34A853"/>
+      <stop offset="62%" stop-color="#34A853" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#34A853" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#gem-star)">
+    <rect width="24" height="24" fill="url(#gem-blue)"/>
+    <rect width="24" height="24" fill="url(#gem-red)"/>
+    <rect width="24" height="24" fill="url(#gem-yellow)"/>
+    <rect width="24" height="24" fill="url(#gem-green)"/>
+  </g>
+</svg>
