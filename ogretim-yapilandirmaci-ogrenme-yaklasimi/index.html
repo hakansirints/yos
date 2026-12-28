@@ -3948,6 +3948,12 @@ function updatePlanCompletion(){
     counter.title='Tamamladığım konular · '+count+'/'+rows.length
     counter.setAttribute('aria-label',counter.title)
   }
+  const days=Array.from(planDays.children)
+  days.sort((a,b)=>Number(a.classList.contains('planFinished'))-Number(b.classList.contains('planFinished'))
+    || a.dataset.dayIndex-b.dataset.dayIndex)
+  days.forEach((day,i)=>{
+    if(planDays.children[i]!==day)planDays.insertBefore(day,planDays.children[i])
+  })
 }
 function drawPlan(){
   const {days,converted}=window.studyConfig.plan
@@ -3959,6 +3965,7 @@ function drawPlan(){
     const date=new Date(2026,11,29+i)
     const today=date.toDateString()===now.toDateString()
     const day=el('details',null,'planDay')
+    day.dataset.dayIndex=i
     const head=el('summary')
     head.append(el('span',(i+1)+'. gün · '+fmt.format(date)))
     const pending=ids.filter(index=>!ready.has(index))
