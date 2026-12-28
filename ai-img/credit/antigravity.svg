@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <clipPath id="agy-arch">
+      <path d="M12 2.4c-1.8 0-3.2 2.6-6.9 14.5-.6 1.8.6 3.5 2.4 2.9 1.9-.6 2.8-2.9 4.5-2.9s2.6 2.3 4.5 2.9c1.8.6 3-1.1 2.4-2.9C15.2 5 13.8 2.4 12 2.4z"/>
+    </clipPath>
+    <linearGradient id="agy-base" x1="2" y1="22" x2="22" y2="2" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34A853"/>
+      <stop offset="52%" stop-color="#4285F4"/>
+      <stop offset="100%" stop-color="#1A73E8"/>
+    </linearGradient>
+    <radialGradient id="agy-red" cx="36%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#EA4335"/>
+      <stop offset="65%" stop-color="#EA4335" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#EA4335" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="agy-yellow" cx="24%" cy="76%" r="52%">
+      <stop offset="0%" stop-color="#FBBC05"/>
+      <stop offset="60%" stop-color="#FBBC05" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#FBBC05" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="agy-green" cx="52%" cy="94%" r="48%">
+      <stop offset="0%" stop-color="#34A853"/>
+      <stop offset="65%" stop-color="#34A853" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#34A853" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#agy-arch)">
+    <rect width="24" height="24" fill="url(#agy-base)"/>
+    <rect width="24" height="24" fill="url(#agy-red)"/>
+    <rect width="24" height="24" fill="url(#agy-yellow)"/>
+    <rect width="24" height="24" fill="url(#agy-green)"/>
+  </g>
+</svg>
