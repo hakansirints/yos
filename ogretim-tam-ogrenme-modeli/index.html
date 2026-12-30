@@ -564,8 +564,11 @@ function alignPlan(){
 planToggle.onclick=()=>{
   if(planDialog.open) return planDialog.close()
   if(!planDays.childElementCount)drawPlan()
+  const firstPending=planDays.querySelector('.planDay:not(.planFinished)')
+  for(const day of planDays.querySelectorAll('.planDay'))day.open=day===firstPending
   planDialog.show()
   alignPlan()
+  planDays.scrollTop=0
   planToggle.setAttribute('aria-expanded','true')
 }
 planDialog.onclose=()=>planToggle.setAttribute('aria-expanded',String(planDialog.open))
@@ -3301,7 +3304,6 @@ function drawPlan(){
   const ready=new Set(converted)
   const panel=planDays, now=new Date()
   const fmt=new Intl.DateTimeFormat('tr-TR',{day:'numeric',month:'long',weekday:'short'})
-  let opened=false
   days.forEach((ids,i)=>{
     const date=new Date(2026,11,29+i)
     const today=date.toDateString()===now.toDateString()
@@ -3321,7 +3323,6 @@ function drawPlan(){
     head.append(aiCount,el('b',null,'readCount'),planCopyButton(label,text,true))
     day.append(head)
     if(today)day.classList.add('today')
-    if(!opened && (today || date>now)){day.open=true;opened=true}
     for(const index of ids){
       const [id,title,course]=library[index]
       const item=el('div')
